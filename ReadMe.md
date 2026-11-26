@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Anshu Verma!<br><br>🎓 I am currently pursuing B.Tech in Computer Science and Engineering from SSIPMT, Raipur.<br><br>- 🔭 I am currently working on Web Development and beginner-friendly projects.<br>- 🤝 I am looking to collaborate on Web Development and Open Source Projects.<br>- 🌱 I am looking for help with improving my coding skills and learning new technologies.<br>- 📚 I am currently learning HTML, CSS, JavaScript, C++, and Python.<br>- 💬 Ask me about HTML, CSS, C++, Python, and Web Development.<br>- ⚡ Fun fact: I love exploring new technologies, learning new things, and turning ideas into reality!<br><br>
+👋 Hi, I'm Anshu Verma!<br><br>🎓 I am currently pursuing B.Tech in Computer Science and Engineering from SSIPMT, Raipur.<br><br>- 🔭 I am currently working on Web Development and beginner-friendly projects.<br>- 🤝 I am looking to collaborate on Web Development and Open Source Projects.<br>- 🌱 I am looking for help with improving my coding skills and learning new technologies.<br>- 📚 I am currently learning HTML, CSS, JavaScript, C++, and Python.<br>- 💬 Ask me about HTML, CSS, C++ and Web Development.<br>- ⚡ Fun fact: I love exploring new technologies, learning new things, and turning ideas into reality!<br><br>
 
 
 ## 🌐 Socials:
